@@ -36,12 +36,13 @@
         <div class="info-box">
             <img src="./assets/robotselfie.png" alt="Gloria Zhu profile picture" class="profile-pic">
             <div class="text-box">
-                <p>Hi! I'm a Masters student at MIT ('27) studying <span class="blue">robotic manipulation</span> and <span class="blue">real-world reinforcement learning</span>. 
-                    I finished my undergrad at the 'tute this past spring, studying <span class="italic">electrical engineering and computer science</span> (6-2) and <span class="italic">industrial design</span> (4-b).
+                <p>Hi! I'm a Masters student at MIT ('27) studying <span class="blue">robot learning</span> with a focus on  
+                    <span class="blue">manipulation and RL</span>. I want to work on robots that make the world a better place - building homes, providing elder care, assisting in surgeries, etc.!
                     
                     <br><br>
-                    I want to work on robot learning and robotic systems that make the world a better place - building homes, providing elder care, assisting in surgeries, etc.!
-                
+                    I finished my undergrad at the 'tute this past spring, studying <span class="italic">electrical engineering and computer science</span> (6-2) 
+                    and <span class="italic">design</span> (4-b).
+                    
                     <br><br>
                     Previously, I worked on trajectory planning at Zoox (Amazon Self-Driving), networking infrastructure at Databricks, and embedded systems at Formlabs.
                 </p>
@@ -67,63 +68,106 @@
         <h2>Research</h2>
 
         <div class="info-box-2 caption">
-            <p class="info-box-2-left">Improbable AI Lab <br>(June 2026 - Present)</p>
+            <p class="info-box-2-left"><span class="bigger-text">Improbable AI Lab</span> <br>(June 2026 - Present)</p>
             <p class="info-box-2-right">
-                Currently, I'm investigating real-world RL techniques for dexterous manipulation, particularly for tasks that are contact-rich.
+                Currently, I'm investigating real-world RL techniques for dexterous manipulation, particularly for contact-rich tasks.
                 <br><br>
-                Previously, I've:
+                So far, I've:
                 <br>
-                <span class="blue yarndings">e</span> trained and deployed force-aware manipulation policies using different flavors of imitation learning (vanilla/diffusion/ACT) on real hardware
+                <span class="blue yarndings">e</span> trained and deployed force-aware manipulation policies using different flavors of imitation learning (ACT, diffusion, HG-DAgger) on real hardware
                 <br>
-                <span class="blue yarndings">e</span> evaluated hyperparameters and failure modes specific to HG-DAgger and other human-gated demo collection/ fine-tuning methods
-                <br>
-                <span class="blue yarndings">b</span> brought up a software/hardware testing bench for robust demo collection, policy rollouts (and interventions), and multimodal sensor fusion on the Flexiv Rizon 4s arm
+                <span class="blue yarndings">b</span> brought up a software/hardware testing bench for robust demo collection, policy rollouts (and interventions), and sensor fusion on a Flexiv Rizon 4s arm
             </p>
-            <p class="info-box-2-left">Biomechatronics Lab <br>(2023-2024)</p>
-            <p class="info-box-2-right">
-                I contributed electronics design, signal processing/analysis, writing, and diagrams to a powered thigh prosthesis project, which was published in Science!
-            </p>
+
+            <p class="info-box-2-left"><span class="bigger-text">Biomechatronics Lab</span> <br>(2023-2024)</p>
+
+            <div class="info-box-2-right">
+                <p>
+                I contributed electronics design, signal processing/analysis, writing, and diagrams to a tissue/bone-integrated powered prosthetic knee project, and aided 
+                with human subject testing and data collection.
+                <br><br>
+                </p>
+                
+                <p class="box bold">
+                    <a href="https://www.science.org/doi/10.1126/science.adv3223" target="_blank">
+                        <!-- <span class="gray-bg"> -->
+                        Shu, T., Levine, D., Yeon, S. H., ... <span class="blue bold">Zhu, G.</span>, ... Herr, H. M. (2025). 
+                        Tissue-integrated bionic knee restores versatile legged movement after amputation. Science, 389(6756), eadv3223.
+                        <!-- </span> -->
+                    </a>
+                </p>
+            </div>
         </div>
 
         <br>
         <hr>
+
+        <h2>Projects & Blogs</h2>
+
+        <a href="./blogs/wip.html">
+            <div class="blog-link">
+                <span class="bigger-text">Real-World RL is a UX Design Problem (Lessons from HIL-SERL)</span>
+            </div>
+        </a>
+
+        <br>
+
+        <a href="./blogs/wip.html">
+            <div class="blog-link">
+                <span class="bigger-text">Monte Carlo localization and path planning in the CS building basement</span>
+            </div>
+        </a>
+
+        <br>
+
+        <a href="./blogs/wip.html">
+            <div class="blog-link">
+                <span class="bigger-text">Making a 5-DOF calligraphy robot in one month (CAD -> Electronics -> Code)</span>
+            </div>
+        </a>
+
+        <br>
+
+        <p>
+            Other projects:
+            <br>
+            - a distributed key/value service built in Go, on top of a full implementation of the Raft consensus algorithm <br>
+            - a compiler for Decaf (simplified C-like language) -> x86-64 assembly, with dataflow optimizations and register allocation
+            <!-- - an automatic chess board using hidden electromagnet on a gantry <br> -->
+        </p>
+
+        <br>
+        <br>
+        <hr>
+        <br>
 
         <h2>Internships</h2>
 
         <div class="info-box-2 caption">
-            <p class="info-box-2-left">Zoox (Amazon Self-Driving) <br><span class="italic">(Summer 2024)</span></p>
+            <p class="info-box-2-left"><span class="bigger-text">Zoox<br></span> (Amazon Self-Driving)</p>
             <p class="info-box-2-right">
-                TODO 1
+                Team: Vehicle Behavior (Costing), Summer 2024
+                <br> <br>
+                I designed, implemented, and analyzed reward functions for autonomous 
+                vehicle behavior around school buses, ensuring correct behavior in 30 resimulated real-world traffic scenarios.
             </p>
-            <p class="info-box-2-left">Databricks <br><span class="italic">(Summer 2025)</span></p>
+            <p class="info-box-2-left"><span class="bigger-text">Databricks</span></p>
             <p class="info-box-2-right">
-                TODO 2
+                Team: Networking Infrastructure, Summer 2025
+                <br> <br>
+                I built and deployed a network probing service in Go to monitor success rates of ingress network requests, 
+                providing coverage to previously unmonitored cloud-to-cloud pathways.
             </p>
-            <p class="info-box-2-left">Formlabs <br><span class="italic">(Fall 2024)</span></p>
+            <p class="info-box-2-left"><span class="bigger-text">Formlabs</span></p>
             <p class="info-box-2-right">
-                TODO 3
+                Team: Embedded Software, Fall 2024
+                <br> <br>
+                I designed, prototyped, and built a feature called “Motor Moves” end-to-end in C++ and 
+                shipped it in the 2024 Fall firmware release to all flagship Form4/4L 3D printer units.
             </p>
         </div>
 
         <br>
-        <hr>
-
-        <h2>Projects</h2>
-
-        <div class="info-box-2 caption">
-            <p class="info-box-2-left">project 1</p>
-            <p class="info-box-2-right">
-                TODO 1
-            </p>
-            <p class="info-box-2-left">project 2</p>
-            <p class="info-box-2-right">
-                TODO 2
-            </p>
-            <p class="info-box-2-left">project 3</p>
-            <p class="info-box-2-right">
-                TODO 3
-            </p>
-        </div>
 
         <div class="footer">
 

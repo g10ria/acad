@@ -9,8 +9,8 @@ function setup() {
     setAndCalculateDimensions();
     // Create canvas
     createCanvas(windowWidth, windowHeight);
-    stroke("rgb(184, 194, 236)")
-    fill("#abb5e2")
+    stroke("rgb(209, 215, 239)")
+    fill("#d0d5ed")
 }
 
 const strokeMin = 1

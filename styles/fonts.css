@@ -9,6 +9,12 @@
 }
 
 @font-face {
+    font-family: "JetBrainsMono-RegularBold";
+    src: url("../fonts/JetBrains_Mono/static/JetBrainsMono-Bold.ttf") format("truetype");
+}
+
+
+@font-face {
     font-family: "Yarndings";
     src: url("../fonts/Yarndings_20/Yarndings20-Regular.ttf") format("truetype");
 }
